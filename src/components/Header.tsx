@@ -9,16 +9,16 @@ const Header: React.FC = () => {
           <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center">
             <div className="w-4 h-4 border-2 border-black rounded-full"></div>
           </div>
-          <span className="text-white font-medium tracking-wider">GLOBE EXPRESS</span>
+          <span className="text-white font-medium tracking-wider fancy-underline">GLOBE EXPRESS</span>
         </div>
         
         <nav className="hidden md:flex items-center space-x-8">
-          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium">HOME</a>
-          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium">HIGHLIGHTS</a>
-          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium">DESTINATIONS</a>
-          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium">TRIPS</a>
-          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium">OFFERS</a>
-          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium">CONTACTS</a>
+          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium fancy-underline">HOME</a>
+          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium fancy-underline">HIGHLIGHTS</a>
+          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium fancy-underline">DESTINATIONS</a>
+          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium fancy-underline">TRIPS</a>
+          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium fancy-underline">OFFERS</a>
+          <a href="#" className="text-white/90 hover:text-white transition-colors text-sm font-medium fancy-underline">CONTACTS</a>
         </nav>
         
         <div className="flex items-center space-x-4">

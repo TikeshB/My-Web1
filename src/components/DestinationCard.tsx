@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 
 interface DestinationCardProps {
-  id: string;
+  id: string; // id is used for key and animation, so keep it in props for future extensibility
   title: string;
   image: string;
   location: string;
@@ -10,6 +10,8 @@ interface DestinationCardProps {
   isExpanded?: boolean;
   onExpand?: () => void;
   delay?: number;
+  className?: string;
+  transitionDuration?: number;
 }
 
 const DestinationCard: React.FC<DestinationCardProps> = ({ 
@@ -20,13 +22,15 @@ const DestinationCard: React.FC<DestinationCardProps> = ({
   index,
   isExpanded = false,
   onExpand,
-  delay = 0
+  delay = 0,
+  className = '',
+  transitionDuration = 1.2
 }) => {
   return (
     <motion.div
       className={`relative rounded-2xl overflow-hidden cursor-pointer group ${
         isExpanded ? 'col-span-2 row-span-2' : ''
-      }`}
+      } ${className}`}
       style={{ aspectRatio: isExpanded ? '16/10' : '4/5' }}
       initial={{ opacity: 0, y: 50, scale: 0.9 }}
       animate={{ 
@@ -37,13 +41,13 @@ const DestinationCard: React.FC<DestinationCardProps> = ({
       }}
       transition={{ 
         delay: delay + index * 0.1, 
-        duration: 0.8, 
+        duration: transitionDuration, 
         ease: "easeOut" 
       }}
       whileHover={{ 
         scale: isExpanded ? 1.02 : 1.05, 
         y: isExpanded ? 0 : -10,
-        transition: { duration: 0.3 }
+        transition: { duration: 0.5 }
       }}
       onClick={onExpand}
     >
